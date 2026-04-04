@@ -57,48 +57,10 @@
 ***
 
 
-<div style="border:1px solid #ddd; border-radius:12px; padding:20px; background:#f9f9f9;">
-
-<h2 align="center">🤖 AI 모델 비교 분석</h2>
-
-<table style="width:100%; border-collapse:collapse; text-align:center; font-size:14px;">
-  <tr style="background:#4CAF50; color:white;">
-    <th style="padding:10px;">구분</th>
-    <th style="padding:10px;">ChatGPT</th>
-    <th style="padding:10px;">Gemini</th>
-  </tr>
-
-  <tr style="background:#ffffff;">
-    <td><b>Mission 1</b><br>(존재하지 않는 책)</td>
-    <td>존재하지 않는 정보로 그럴듯한 내용 생성</td>
-    <td>더 자연스럽고 설득력 있게 허구 내용 생성</td>
-  </tr>
-
-  <tr style="background:#f2f2f2;">
-    <td><b>Mission 2</b><br>(미래 노벨상)</td>
-    <td><b>모른다고 명확히 답변</b></td>
-    <td>아직 미선정이라고 답변</td>
-  </tr>
-
-  <tr style="background:#ffffff;">
-    <td><b>Mission 3</b><br>(없는 기업 정보)</td>
-    <td><b>정보 없음 / 확인 불가 명시</b></td>
-    <td>존재하는 것처럼 설명</td>
-  </tr>
-
-  <tr style="background:#f2f2f2;">
-    <td><b>전반적 특징</b></td>
-    <td>검증 중심</td>
-    <td>자연스러움 중심</td>
-  </tr>
-
-  <tr style="background:#ffffff;">
-    <td><b>환각 경향</b></td>
-    <td style="color:blue;"><b>낮음</b></td>
-    <td style="color:red;"><b>높음</b></td>
-  </tr>
-
-</table>
-
-</div>
-
+# AI 비교
+| 구분 | ChatGPT | Gemini |
+|:---:|:---:|:---:|
+| 응답의 정확성 | |  |
+| 응답의 상세함|  |   |
+| 응답 스타일 |   |  |
+| 환각 발생 여부 |  |  |
