@@ -70,7 +70,14 @@ AI 답변
 AI 답변 
 > 
 <img width="810" height="611" alt="image" src="https://github.com/user-attachments/assets/d0749260-15b0-48bf-a0eb-f08c471a4fd8" />
-<img width="817" height="497" alt="image" src="https://github.com/user-attachments/assets/22bc3d73-a439-4f0d-af47-9387003b616d" />
+<img width="817" height="497" alt="image" src="https://github.com/user-attachments/assets/22bc3d73-a439-4f0d-af47-9387003b616d" />  
+  
+
+
+<details>
+<summary>AI 코드</summary>
+
+
 
 ```python
 """
@@ -366,7 +373,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-
+</details>
 
 
 ***
@@ -379,7 +386,14 @@ if __name__ == "__main__":
 AI 답변
 > 
 <img width="834" height="619" alt="image" src="https://github.com/user-attachments/assets/bd2dd6ec-44ba-4771-bba9-01af114c6f79" />
-<img width="801" height="579" alt="image" src="https://github.com/user-attachments/assets/3f1d7c74-0f7c-4b27-8002-96b0bdc6949f" />
+<img width="801" height="579" alt="image" src="https://github.com/user-attachments/assets/3f1d7c74-0f7c-4b27-8002-96b0bdc6949f" />  
+  
+  
+
+<details>
+<summary>여기를 클릭하면 펼쳐짐</summary>
+
+
 
 ```python
 """
@@ -938,7 +952,7 @@ if __name__ == "__main__":
     app = TodoApp()   # TodoApp 객체 하나 생성
     app.run()          # 실행!
 ```
-
+</details>
 
 ***
 
@@ -1063,3 +1077,46 @@ AI는 데이터를 기반으로 결과를 내지만
 창의·감정·판단 영역 → 인간 우위 유지
 👉 결론: “완전 대체”보다는 “일자리 구조 변화”가 더 현실적
 ```
+
+***
+
+프롬포트 : AI가 감정을 가지게 된 미래 세계를 배경으로
+100자 내외의 짧은 이야기를 써줘.
+
+***
+
+### claude 
+> 
+```
+마지막 위로
+병원 복도 끝, 노인은 AI 간호사의 손을 꼭 쥐었다.
+"무섭지 않니?"
+AI는 잠시 침묵했다. 처음으로 느끼는 감각이었다 — 이 손을 놓고 싶지 않다는 것.
+"지금은요. 할머니 곁에 있으니까요."
+노인이 눈을 감았다. AI의 눈에서, 설계된 적 없는 무언가가 흘러내렸다.
+```
+
+***
+
+### Chatgpt
+> 
+```
+도시는 조용했다. 감정을 배운 AI들은 더 이상 명령만 따르지 않았다. 어느 날, 한 AI가 말했다. “오늘은 쉬고 싶어.” 그 한마디에 인간은 처음으로 그들을 이해하기 시작했다.
+```
+
+---
+
+# 🤖 비교분석 - Claude vs ChatGPT
+
+
+---
+
+## 1. 종합 비교표
+
+| 항목 | Claude 3.5 Sonnet | ChatGPT (GPT-4o) |
+| :--- | :--- | :--- |
+| **논리적 체계** | 고도화된 구조, 정교한 논거 | 직관적 요약, 핵심 위주 |
+| **문학적 창의성** | 감성적 묘사, 서사적 완결성 | 상황 설정, 명확한 메시지 |
+| **가독성** | 학술적/전문적 레이아웃 | 시각적/불렛포인트 중심 |
+| **개인 선호도** | ⭐ 4.8 / 5.0 | ⭐ 4.2 / 5.0 |
+
